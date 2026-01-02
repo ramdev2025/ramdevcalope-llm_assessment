@@ -12,8 +12,7 @@ This project serves as a comprehensive solution for analyzing employee sentiment
 ### Installation
 1.  **Clone the repository:**
     ```bash
-    git clone <repository_url>
-    cd <repository_directory>
+    git clone https://github.com/ramdev2025/ramdevcalope-llm_assessment.git
     ```
 
 2.  **Install Dependencies:**
